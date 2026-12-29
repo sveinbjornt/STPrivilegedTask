@@ -14,13 +14,17 @@ Implemented in Objective-C.
 
 STPrivilegedTask was created a *very long time ago* (~2005) and has a long history. It has been
 updated over the years to work with the latest versions of **macOS** (macOS 15 "Sequoia" as of writing)
-and is available via [CocoaPods](https://cocoapods.org). It relies on a native system function that
+and is available via Swift Package Manager and [CocoaPods](https://cocoapods.org). It relies on a native system function that
 has been deprecated since Mac OS X 10.7 "Lion" (2011) and will fail gracefully if the function is
 not available in a future version of the operating system. That being said, *caveat emptor!*
 
 ## Usage
 
-Add the following to your `Podfile` target's dependencies:
+With [Swift Package Manager](https://www.swift.org/documentation/package-manager/), choose
+*File > Add Package Dependencies…* in Xcode and enter
+`https://github.com/sveinbjornt/STPrivilegedTask.git`. The package requires macOS 10.13 or later.
+
+With CocoaPods, add the following to your `Podfile` target's dependencies:
 
 ```ruby
     pod 'STPrivilegedTask', '~> 1.0.9'
@@ -33,6 +37,9 @@ To import:
 ```objective-c
 #import "STPrivilegedTask.h"
 ```
+
+With Swift Package Manager, `@import STPrivilegedTask;` works too, and so does
+`import STPrivilegedTask` in Swift.
 
 ## Examples
 
