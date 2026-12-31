@@ -15,3 +15,6 @@ jobs:
 
     - name: Build
       run: xcodebuild -project PrivilegedTaskExample/PrivilegedTaskExample.xcodeproj -scheme PrivilegedTaskExample build
+
+    - name: Build Swift package
+      run: swift build
